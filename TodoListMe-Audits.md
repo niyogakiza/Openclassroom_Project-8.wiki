@@ -14,6 +14,6 @@ In my point of view are many things that could be done to improve the performanc
 * Some third-party scripts may contain known security vulnerabilities that are easily identified and exploited by attackers.so is better you use the updated versions.
 * Make sure app's short_name few than 12 characters to ensure that it's not truncated on home screens.
 * Image displayed sizes should match their natural aspect ration.
-* All sites should be protected with HTTPS, even ones that handle sensitive data, HTTPS prevents intruders from tampering with or passively listening in on the communications between your app and your users.
+* All sites should be protected with HTTPS, even the one that doesn't handle sensitive data, HTTPS prevents intruders from tampering with or passively listening in on the communications between your app and your users.
 * All JavaScripts should be in main or js files not inline so that all .js files will be minified in one file.
 * To make your app respond to user input faster, you need to optimize how your code runs in the browser.they are several tips online on rendering performance, these tips range from offloading computation to web workers in order to free up the main thread, to refactoring your CSS selectors to perform fewer calculations, to using CSS properties that minimize the amount of browser-intensive operations.
