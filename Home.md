@@ -20,14 +20,14 @@ npm install
    * [store.js](wiki/store.js)
    * [template.js](wiki/template.js)
    * [view.js](wiki/view.js)
-* [node_modules](node_modules)
+* [node_modules](P:8-OC/node_modules)
 
 * [test](wiki/test)
-   * [ControllerSpec.js](/ControllerSpec.js) 
-   * [SpecRunner.html](/SpecRunner.html)
-* [index.html](/index.html)
-* [licence.md](licence.md)
-* [package.json](package.json)
+   * [ControllerSpec.js](P:8-OC/ControllerSpec.js) 
+   * [SpecRunner.html](P:8-OC/SpecRunner.html)
+* [index.html](P:8-OC/index.html)
+* [licence.md](P:8-OC/licence.md)
+* [package.json](P:8-OC/package.json)
  
 ### Authors
 
