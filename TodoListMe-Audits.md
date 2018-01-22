@@ -1,5 +1,5 @@
 ### TodoListMe Audits
-The competitor's site doesn't seem to be good we have **0 Performance**, **Progressive web app is 9**, Accessibility is good but **Best Practice is 50**
+The competitor's site doesn't seem to be good we have ** 48 Performance**, **Progressive web app is 9**, Accessibility is good but **Best Practice is 56**
 In my point of view are many things that could be done to improve the performance:
 * Add a viewport meta tag to optimise your app for mobile screens
 * If the width of your app's content doesn't match the width of the viewport, your app might not be optimized for mobile screens.
