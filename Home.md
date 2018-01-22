@@ -10,30 +10,35 @@ npm install
 * To View the App in your Browser Open it index.html file 
 * To view Jasmine testing results run SpecRunner.html
 ### Structure
+
 * js files
 
    * [app.js](wiki/app.js)
+   * [controller.js](wiki/controller.js)
+   * [helpers.js](wiki/helpers.js)
+   * [model.js](wiki/model.js)
+   * [store.js](wiki/store.js)
+   * [template.js](wiki/template.js)
+   * [view.js](wiki/view.js)
+* [node_modules](node_modules)
+
+* [test](wiki/test)
+   * [ControllerSpec.js](/ControllerSpec.js) 
+   * [SpecRunner.html](/SpecRunner.html)
+* [index.html](/index.html)
+* [licence.md](licence.md)
+* [package.json](package.json)
  
+### Authors
 
 
+<h>
 
 
+* Oscar Godson: Initial Work
 
+* Christoph Burgmer: Refactored
 
-
-
-The todo App is an application that used to list the work or any kind of list of what must be done
-like in building projects, or in daily life for what someone must accomplish. 
-for example:
-1. create a todo(a name or a title of what you will do) 
-2. delete or modify a todo
-3. see all the list of completed ones(toggle all todos completed)
-4. you can clear(delete all completed or even delete the one you just want to remove from the list)
-5. Also, you can filter them by each section for example if you wish to see only the completed ones 
-or the one that is still active(not yet done) or all on the list also you can delete (clear all completed).
-is very interesting application and is well done, can be useful to use it. 
-
-
-
+* Aimable Niyogakiza: Project8 Openclassroom Enhance an existing project
 
 
