@@ -1,4 +1,25 @@
-### Todo Application Overview
+### Todos Application Overview
+Todos Application aims to facilitate the work and organization of our users through Todos List App.
+
+ ### SetUp
+* Download or clone the Application
+* install node 
+```
+npm install
+```
+* To View the App in your Browser Open it index.html file 
+* To view Jasmine testing results run SpecRunner.html
+### Structure
+* js 
+ 
+
+
+
+
+
+
+
+
 The todo App is an application that used to list the work or any kind of list of what must be done
 like in building projects, or in daily life for what someone must accomplish. 
 for example:
