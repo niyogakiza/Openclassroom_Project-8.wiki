@@ -10,7 +10,9 @@ npm install
 * To View the App in your Browser Open it index.html file 
 * To view Jasmine testing results run SpecRunner.html
 ### Structure
-* js 
+* js files
+
+   * [app.js](wiki/app.js)
  
 
 
