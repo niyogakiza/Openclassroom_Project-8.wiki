@@ -1,5 +1,5 @@
 ### app.js
-This file launches the application by creating a function for a todo list by passing its name as an argument. then creates all necessary elements for the application operation those are storage, model, template, view, and controller, then it contains also todo-vanillajs where we call the setView function when we load the page or change the hash which allows our application  to display the corresponding view for example like (``````active, completed).
+This file launches the application by creating a function for a todo list by passing its name as an argument. then creates all necessary elements for the application operation those are storage, model, template, view, and controller, then it contains also todo-vanillajs where we call the setView function when we load the page or change the hash which allows our application  to display the corresponding view for example like (active, completed).
 ```
 function Todo(name) {
 		this.storage = new app.Store(name);
