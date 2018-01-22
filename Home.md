@@ -22,7 +22,7 @@ npm install
    * [view.js](wiki/view.js)
 * [node_modules](P:8-OC/node_modules)
 
-* [test](wiki/test)
+* [test](P:8-OC/test)
    * [ControllerSpec.js](P:8-OC/ControllerSpec.js) 
    * [SpecRunner.html](P:8-OC/SpecRunner.html)
 * [index.html](P:8-OC/index.html)
