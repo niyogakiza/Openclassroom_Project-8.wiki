@@ -17,3 +17,11 @@ In my point of view are many things that could be done to improve the performanc
 * All sites should be protected with HTTPS, even the one that doesn't handle sensitive data, HTTPS prevents intruders from tampering with or passively listening in on the communications between your app and your users.
 * All JavaScripts should be in main or js files not inline so that all .js files will be minified in one file.
 * To make your app respond to user input faster, you need to optimize how your code runs in the browser.they are several tips online on rendering performance, these tips range from offloading computation to web workers in order to free up the main thread, to refactoring your CSS selectors to perform fewer calculations, to using CSS properties that minimize the amount of browser-intensive operations.
+* On progressive web apps, we must be sure that the most features work well, some of them are:
+To have fast load page on different connections like on 3G OR 2G which are used with most of the people
+The app must be responsive,
+Linkable for example like on social media,
+Be fast in whole experience not only on start-up,
+Secure,
+instant loading,
+and discoverable for different browsers.
